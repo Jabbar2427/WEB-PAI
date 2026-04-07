@@ -1,0 +1,168 @@
+/* ============================================
+   SMK Indonesia Digital - Output CSS
+   Tailwind-like Utility Classes
+   ============================================ */
+
+/* === WIDTH UTILITIES === */
+.w-full { width: 100%; }
+.w-fit { width: fit-content; }
+.min-w-0 { min-width: 0; }
+
+/* === HEIGHT UTILITIES === */
+.h-full { height: 100%; }
+
+/* === MAX WIDTH === */
+.max-w-\[1130px\] { max-width: 1130px; }
+
+/* === MARGIN === */
+.mx-auto { margin-left: auto; margin-right: auto; }
+.mt-auto { margin-top: auto; }
+
+/* === PADDING === */
+.p-4 { padding: 1rem; }
+
+/* === DISPLAY === */
+.block { display: block; }
+.inline-block { display: inline-block; }
+.inline-flex { display: inline-flex; }
+
+/* === POSITION === */
+.relative { position: relative; }
+.absolute { position: absolute; }
+.z-10 { z-index: 10; }
+.z-20 { z-index: 20; }
+
+/* === OVERFLOW === */
+.overflow-hidden { overflow: hidden; }
+
+/* === OBJECT FIT === */
+.object-cover { object-fit: cover; }
+
+/* === TEXT COLORS === */
+.text-white { color: #ffffff; }
+.text-\[\#FF6B18\] { color: #FF6B18; }
+.text-\[\#A3A6AE\] { color: #A3A6AE; }
+.text-\[\#1A1D26\] { color: #1A1D26; }
+
+/* === BACKGROUND === */
+.bg-white { background-color: #ffffff; }
+.bg-\[\#F9F9FC\] { background-color: #F9F9FC; }
+.bg-\[\#FF6B18\] { background-color: #FF6B18; }
+.bg-gray-300 { background-color: #D1D5DB; }
+.bg-\[\#F1F5F9\] { background-color: #F1F5F9; }
+
+/* === FONT FAMILY === */
+.font-\[Poppins\] { font-family: 'Poppins', sans-serif; }
+
+/* === FONT WEIGHT === */
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+
+/* === TEXT SIZE === */
+.text-sm { font-size: 0.875rem; }
+.text-xs { font-size: 0.75rem; }
+
+/* === TEXT ALIGN === */
+.text-left { text-align: left; }
+
+/* === HOVER === */
+.hover\:underline:hover { text-decoration: underline; }
+
+/* === CURSOR === */
+.cursor-pointer { cursor: pointer; }
+
+/* === BORDER RADIUS === */
+.rounded-full { border-radius: 9999px; }
+.rounded-lg { border-radius: 0.5rem; }
+
+/* === SHADOW === */
+.shadow-sm { box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); }
+
+/* === TRANSITIONS === */
+.transition-all { transition-property: all; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); transition-duration: 300ms; }
+.duration-300 { transition-duration: 300ms; }
+.duration-500 { transition-duration: 500ms; }
+
+/* === ROTATE === */
+.rotate-180 { transform: rotate(180deg); }
+
+/* === SPECIAL UTILITY FOR SECTIONS === */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* === GRADIENT OVERLAY FIX === */
+.featured-news-card > div[class*="linear-gradient"] {
+  pointer-events: none;
+}
+
+/* === IMAGE LOADING FIX === */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* === FIX FOR CAROUSEL RESPONSIVE === */
+@media (max-width: 768px) {
+  .featured-news-card {
+    height: 300px !important;
+  }
+  
+  .featured-news-card .w-full {
+    padding: 24px !important;
+  }
+  
+  .featured-news-card a[style*="font-size: 30px"] {
+    font-size: 20px !important;
+  }
+}
+
+/* === FIX FOR NEWS CARDS RESPONSIVE === */
+@media (max-width: 900px) {
+  section > .flex[style*="gap: 30px"] {
+    flex-direction: column !important;
+  }
+  
+  section > .flex[style*="gap: 30px"] > div[style*="width: 66.6%"],
+  section > .flex[style*="gap: 30px"] > div[style*="width: 33.4%"] {
+    width: 100% !important;
+  }
+  
+  .card-news[style*="width: 50%"] {
+    width: 100% !important;
+  }
+  
+  section > .flex[style*="gap: 20px"] {
+    flex-direction: column !important;
+  }
+}
+
+/* === PETA SECTION RESPONSIVE === */
+@media (max-width: 768px) {
+  section#Peta-Sekolah > .bg-white {
+    flex-direction: column !important;
+  }
+  
+  section#Peta-Sekolah > .bg-white > div[style*="width: 40%"],
+  section#Peta-Sekolah > .bg-white > div[style*="width: 60%"] {
+    width: 100% !important;
+  }
+  
+  section#Peta-Sekolah > .bg-white > div[style*="width: 60%"] {
+    height: 250px !important;
+  }
+}
+
+/* === NAVBAR RESPONSIVE === */
+@media (max-width: 900px) {
+  #Navbar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  #Navbar > div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
